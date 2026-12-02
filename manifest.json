@@ -1,7 +1,7 @@
 {
-  "name": "UniVic",
-  "short_name": "UniVic",
-  "description": "Semestre Primavera 2026: malla, horario, evaluaciones y avance de media buying, inglés y checo.",
+  "name": "Mis Cursos",
+  "short_name": "Mis Cursos",
+  "description": "Skalers media buying: módulos MB100 a MB401, lecciones con checklist y notas, XP, racha y meta diaria.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",
@@ -10,9 +10,29 @@
   "background_color": "#011A43",
   "theme_color": "#011A43",
   "icons": [
-    { "src": "icons/icon-180.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icons/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

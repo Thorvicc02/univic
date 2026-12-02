@@ -1,4 +1,4 @@
-const CACHE = "univic-v2";
+const CACHE = "mis-cursos-v3";
 const ASSETS = [
   "./",
   "./index.html",
@@ -21,7 +21,7 @@ self.addEventListener("install", e => {
 self.addEventListener("activate", e => {
   e.waitUntil((async () => {
     const ks = await caches.keys();
-    await Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)));
+    await Promise.all(ks.filter(k => k !== CACHE && /^(mis-cursos|univic|mi-u)-/.test(k)).map(k => caches.delete(k)));
     await self.clients.claim();
   })());
 });
